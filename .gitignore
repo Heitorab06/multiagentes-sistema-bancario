@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
