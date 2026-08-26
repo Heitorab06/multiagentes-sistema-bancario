@@ -1,77 +1,43 @@
-# Projeto Final IA - Copiloto de Marketing Bancário
+# AI Capstone Project - Bank Marketing Copilot
 
-Projeto acadêmico desenvolvido para demonstrar uma aplicação prática de Inteligência Artificial em um contexto de negócio. A proposta é usar dados de marketing bancário para apoiar decisões comerciais com três frentes principais: classificação de adesão, previsão de demanda e recomendação de abordagem.
+An academic project developed to demonstrate a practical application of Artificial Intelligence in a business context. The goal is to leverage bank marketing data to support commercial decision-making across three primary pillars: conversion/subscription classification, demand forecasting, and approach recommendation.
 
-## Visão geral
+## Overview
 
-O sistema foi pensado como um copiloto inteligente para apoiar ações de marketing e retenção de clientes. A aplicação recebe um cliente selecionado, analisa o perfil e entrega respostas em linguagem natural com apoio de modelos de machine learning e regras de negócio.
+The system was designed as an intelligent copilot to support marketing campaigns and customer retention strategies. The application takes a selected client, analyzes their profile, and delivers natural language insights backed by machine learning models and business logic rules.
 
-O projeto foi estruturado para ser fácil de demonstrar em portfólio, especialmente para quem está buscando a primeira vaga na área de IA, ciência de dados ou machine learning.
+This project was structured for easy portfolio presentation, especially for candidates pursuing their first role in AI, Data Science, or Machine Learning.
 
-## Funcionalidades
+## Features
 
-- Classificação da probabilidade de um cliente aderir à oferta.
-- Previsão do número de adesões no mês seguinte.
-- Recomendação de ação comercial, oferta e abordagem.
-- Interface interativa em Streamlit para explorar os dados e testar as ferramentas.
-- Suporte opcional a provedores de LLM, com modo heurístico local funcionando sem chave de API.
+- **Conversion Probability Classification:** Predicts the likelihood of a client subscribing to the offer.
+- **Demand Forecasting:** Forecasts the total number of subscriptions for the following month.
+- **Smart Recommendations:** Suggests tailored commercial actions, offers, and communication approaches.
+- **Interactive Web Interface:** Streamlit-powered UI to explore data and interactively test pipeline tools.
+- **Flexible LLM Support:** Optional integration with LLM providers, alongside a built-in local heuristic mode that runs seamlessly without any API keys.
 
-## Tecnologias utilizadas
+## Tech Stack
 
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- Scikit-learn
-- XGBoost
-- Joblib
-- UCI Machine Learning Repository
-- Integrações LangChain para suporte opcional a LLMs
+- **Core:** Python
+- **Frontend / UI:** Streamlit
+- **Data Processing:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn, XGBoost, Joblib
+- **Data Source:** UCI Machine Learning Repository
+- **LLM Integrations:** LangChain (for optional LLM provider support)
 
-## Estrutura do projeto
+## Project Structure
 
-- `cloud_core.py`: núcleo da lógica do sistema, carregamento de dados, treinamento e orquestração do copiloto.
-- `cloud_streamlit.py`: interface principal da aplicação.
-- `streamlit/app.py`: arquivo auxiliar da pasta da interface.
-- `streamlit/models/`: modelos treinados salvos em disco.
-- `streamlit/data/`: dataset utilizado no projeto.
-- `requirements.txt`: dependências do ambiente.
-- `.gitignore`: exclusões de arquivos locais e sensíveis.
+- `cloud_core.py`: Core system logic, data ingestion, model training, and copilot orchestration.
+- `cloud_streamlit.py`: Main application entry point for the Streamlit interface.
+- `streamlit/app.py`: Auxiliary application script for the interface module.
+- `streamlit/models/`: Serialized pre-trained models stored on disk.
+- `streamlit/data/`: Local dataset files used across the project.
+- `requirements.txt`: Environment dependencies and packages.
+- `.gitignore`: Rules for ignoring sensitive and local runtime files.
 
-## Como executar localmente
+## Getting Started Locally
 
-1. Crie e ative um ambiente virtual.
-2. Instale as dependências:
-
+1. Create and activate a Python virtual environment:
 ```bash
-pip install -r requirements.txt
-```
-
-3. Execute a aplicação:
-
-```bash
-streamlit run cloud_streamlit.py
-```
-
-## Variáveis de ambiente
-
-O projeto pode funcionar sem chaves externas usando o modo heurístico. Se quiser habilitar provedores de LLM, configure um arquivo `.env` local com as chaves necessárias.
-
-Exemplos de variáveis aceitas:
-
-- `GOOGLE_API_KEY`
-
-
-## Objetivo acadêmico
-
-Este projeto foi montado para evidenciar competências valorizadas em vagas júnior de IA e dados, como:
-
-- organização de pipeline;
-- tratamento e exploração de dados;
-- modelagem com machine learning;
-- integração entre modelos e interface web;
-- comunicação de resultados de forma clara para negócio.
-
-## Observação
-
-O dataset utilizado é o UCI Bank Marketing. O carregamento é feito em tempo de execução, então a primeira inicialização pode demorar um pouco mais.
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
